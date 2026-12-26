@@ -10,6 +10,7 @@ init:
     define nar2 = nvl_narrator
     define m = Character("Marty")
     define p = Character("Pietro")
+    define s = Character("Samael")
     
 
 image arrow:
